@@ -2,12 +2,10 @@
 
 Como fazer um "olá mundo" em Java:
 
-* No seu navegador pesquise por Replit;
+* No seu navegador pesquise por "Replit";
 * Entre no site, e caso não tiver uma conta, crie uma usando a sua do Github;
-
-
-
-
+* Ao criar a conta, você deverá criar um template, pesquisando por "replit/Java";
+Após criar a página, pesquise por "W3Schools" e cole esse código na sua página:
 ```
 
 ```
