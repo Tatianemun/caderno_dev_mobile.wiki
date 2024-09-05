@@ -21,3 +21,5 @@ fun main() {
 }
 ```
 * Se preferir, pode colocar um comentário no seu código, é só usar ```//``` e escrever o que quiser. Caso queria escrever multicomentários use: ```/* */```. É importante ressaltar que esses comentários não aparecerão no seu console.
+
+### Variáveis
