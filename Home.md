@@ -32,3 +32,6 @@ print(5+6)
 ```
 print(3*4)
 ```
+
+### Variável
+* Para criar uma variável do tipo string
