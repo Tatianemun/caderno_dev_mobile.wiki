@@ -24,8 +24,11 @@ fun main() {
 
 ### Operação Matemática
 
-* Para criar uma operação de adição no seu código, é só colocar o número seguido de ```+``` e outro número, como no exemplo abaixo:
+* Para criar uma operação de adição no seu código, é só colocar ```+``` entre os números, como no exemplo abaixo:
 ```
 print(5+6)
 ```
-* Para criar uma variável de multiplicação no seu código
+* Para criar uma operação de multiplicação no seu código, é só colocar ```*``` entre os números, dessa maneira:
+```
+print(3*4)
+```
