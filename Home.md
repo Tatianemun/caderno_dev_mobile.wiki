@@ -13,4 +13,10 @@ public class Main { public static void main(String[] args) { System.out.println(
 
 ## Como fazer um "olá mundo" em Kotlin:
 * Faça os dois primeiros passos do tutorial acima;
-*
+* Agora você deverá criar um template, para isso pesquise por "replit/Kotlin";
+* Após criar a página, pesquise por "W3Schools" e cole esse código na sua página:
+```
+fun main() {
+  println("Olá mundo")
+}
+```
