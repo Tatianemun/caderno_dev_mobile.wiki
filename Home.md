@@ -39,3 +39,5 @@ print(3*4)
 var frase="Uma frase do tipo string"
 println(frase)
 ```
+
+* Lembre-se de sempre clicar em "Run" em cada etapa para testar se seu código está funcionando.
