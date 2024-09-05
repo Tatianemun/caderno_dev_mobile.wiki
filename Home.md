@@ -34,4 +34,8 @@ print(3*4)
 ```
 
 ### Variável
-* Para criar uma variável do tipo string
+* Para criar uma variável do tipo string, é só seguir esse exemplo:
+```
+var frase="Uma frase do tipo string"
+println(frase)
+```
