@@ -22,9 +22,10 @@ fun main() {
 ```
 * Se preferir, pode colocar um comentário no seu código, é só usar ```//``` e escrever o que quiser. Caso queria escrever multicomentários use: ```/* */```. É importante ressaltar que esses comentários não aparecerão no seu console.
 
-### Variáveis
+### Operação Matemática
 
-* Para criar uma variável de somar no seu código, coloque isto:
+* Para criar uma operação de adição no seu código, é só colocar o número seguido de ```+``` e outro número, como no exemplo abaixo:
 ```
 print(5+6)
 ```
+* Para criar uma variável de multiplicação no seu código
