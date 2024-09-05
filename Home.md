@@ -1,6 +1,6 @@
 # Caderno Desenvolvimento Mobile
 
-Como fazer um "olá mundo" em Java:
+## Como fazer um "olá mundo" em Java:
 
 * No seu navegador pesquise por "Replit";
 * Entre no site, e caso não tiver uma conta, crie uma usando a sua do Github;
@@ -11,6 +11,6 @@ public class Main { public static void main(String[] args) { System.out.println(
 ```
 * Depois clique no botão "Run" e a frase "olá mundo" aparecerá no seu console.
 
-Como fazer um "olá mundo" em Kotlin:
+## Como fazer um "olá mundo" em Kotlin:
 * Faça os dois primeiros passos do tutorial acima;
 *
