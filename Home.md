@@ -10,3 +10,7 @@ Como fazer um "olá mundo" em Java:
 public class Main { public static void main(String[] args) { System.out.println("olá mundo"); } }
 ```
 * Depois clique no botão "Run" e a frase "olá mundo" aparecerá no seu console.
+
+Como fazer um "olá mundo" em Kotlin:
+* Faça os dois primeiros passos do tutorial acima;
+*
