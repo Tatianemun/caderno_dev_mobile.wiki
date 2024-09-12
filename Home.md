@@ -41,3 +41,5 @@ println(frase)
 ```
 
 * Lembre-se de sempre clicar em "Run" em cada etapa para testar se seu código está funcionando.
+
+##Como criar variáveis no Koplin
