@@ -44,6 +44,21 @@ println(frase)
 
 ## Como criar variáveis no Koplin
 
-Em seu navegador, pesquise por "replit.com";
-Entre em sua conta e se preferir, crie um template ou use o seu template anterior;
-Agora pesquise por "W3school Koplin;
+* Em seu navegador, pesquise por "replit.com";
+* Entre em sua conta e se preferir, crie um template ou use o seu template anterior;
+* Agora substitua qualquer código existente por esse:
+```
+fun main() {
+  println("Olá, qual é seu nome?")
+  var nome: String = readLine()!!
+  println("Seja bem Vindo")
+  println(nome)
+  println("Qual a sua idade?")
+  var idade: String = readLine()!!
+  var idadeint: Int = 0
+  idadeint = idade.toInt()
+  println("Sua idade é:")
+  println(idade)
+  
+}
+```
