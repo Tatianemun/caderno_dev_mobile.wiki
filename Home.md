@@ -46,7 +46,7 @@ println(frase)
 
 * Em seu navegador, pesquise por "replit.com";
 * Entre em sua conta e se preferir, crie um template ou use o seu template anterior;
-* Agora substitua qualquer código existente por esse:
+* Se estiver usando um template anterior, substitua o código existente por esse abaixo. Caso tenha criado um template novo, cole esse código:
 ```
 fun main() {
   println("Olá, qual é seu nome?")
@@ -62,3 +62,4 @@ fun main() {
   
 }
 ```
+Clique no botão "Run" para executar o código. Agora você poderá interagir com o programa.
